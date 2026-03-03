@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scoops & Dreams — Premium Ice Cream</title>
+  <meta name="description"
+    content="Scoops & Dreams — Artisan ice cream crafted with love. Customize your perfect scoop, explore our menu, and indulge in pure happiness." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ───────────── NAV ───────────── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">🍦</span>
+      <span class="brand-name">Scoops <em>&amp; Dreams</em></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#customizer">Customize</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+    <button class="cart-btn" id="cartBtn" aria-label="View Cart">
+      <span class="cart-icon">🛒</span>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- ───────────── HERO ───────────── -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="blob blob-1"></div>
+      <div class="blob blob-2"></div>
+      <div class="blob blob-3"></div>
+      <div class="particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✨ Artisan &amp; Handcrafted</div>
+      <h1 class="hero-title">
+        Life is <em>Sweeter</em><br>with Every Scoop
+      </h1>
+      <p class="hero-subtitle">
+        Premium artisan ice cream made with the finest ingredients.<br>
+        Pick your flavor, stack your scoops, and taste pure happiness.
+      </p>
+      <div class="hero-cta">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#customizer" class="btn btn-ghost">Build Your Scoop</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span class="stat-num">40+</span><span class="stat-label">Flavors</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">12</span><span class="stat-label">Toppings</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-num">100%</span><span class="stat-label">Natural</span></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="ice-cream-float">
+        <div class="float-glow"></div>
+        <div class="big-cone">
+          <div class="scoop scoop-top s-strawberry">
+            <div class="scoop-shine"></div>
+            <div class="drip drip-1"></div>
+          </div>
+          <div class="scoop scoop-mid s-chocolate">
+            <div class="scoop-shine"></div>
+            <div class="drip drip-2"></div>
+          </div>
+          <div class="scoop scoop-bot s-vanilla">
+            <div class="scoop-shine"></div>
+          </div>
+          <div class="cone-body">
+            <div class="cone-pattern"></div>
+          </div>
+          <div class="cherry">🍒</div>
+          <div class="sprinkles">
+            <span style="--rx:12px;--ry:-8px;--rot:30deg;--c:#ff6b6b"></span>
+            <span style="--rx:-15px;--ry:5px;--rot:-45deg;--c:#ffd93d"></span>
+            <span style="--rx:20px;--ry:10px;--rot:60deg;--c:#6bcb77"></span>
+            <span style="--rx:-10px;--ry:-15px;--rot:15deg;--c:#4d96ff"></span>
+            <span style="--rx:25px;--ry:-5px;--rot:-20deg;--c:#ff6b6b"></span>
+            <span style="--rx:-20px;--ry:12px;--rot:75deg;--c:#c77dff"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-hint">
+      <span>Scroll to explore</span>
+      <div class="scroll-arrow">↓</div>
+    </div>
+  </section>
+
+  <!-- ───────────── FEATURES ───────────── -->
+  <section class="features-bar">
+    <div class="feature-item">
+      <span class="f-icon">🌿</span>
+      <div>
+        <strong>All Natural</strong>
+        <p>No artificial colors or preservatives</p>
+      </div>
+    </div>
+    <div class="feature-item">
+      <span class="f-icon">🥛</span>
+      <div>
+        <strong>Farm Fresh</strong>
+        <p>Sourced from local dairy farms</p>
+      </div>
+    </div>
+    <div class="feature-item">
+      <span class="f-icon">🎨</span>
+      <div>
+        <strong>Custom Creations</strong>
+        <p>Build your own dream scoop</p>
+      </div>
+    </div>
+    <div class="feature-item">
+      <span class="f-icon">🚀</span>
+      <div>
+        <strong>Fast Delivery</strong>
+        <p>Cold-packed & delivered fresh</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── MENU ───────────── -->
+  <section class="menu-section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Our Menu</span>
+        <h2 class="section-title">Flavors That <em>Melt</em> Your Heart</h2>
+        <p class="section-sub">Each flavor is crafted with real fruit, premium dairy, and a whole lot of love.</p>
+      </div>
+
+      <div class="filter-tabs" id="filterTabs">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="classic">Classic</button>
+        <button class="filter-btn" data-filter="fruit">Fruity</button>
+        <button class="filter-btn" data-filter="premium">Premium</button>
+        <button class="filter-btn" data-filter="vegan">Vegan</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- Cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── CUSTOMIZER ───────────── -->
+  <section class="customizer-section" id="customizer">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Build Your Own</span>
+        <h2 class="section-title">Your Perfect <em>Scoop</em></h2>
+        <p class="section-sub">Mix, match, and stack your dream ice cream in real-time.</p>
+      </div>
+
+      <div class="customizer-layout">
+
+        <!-- Live Preview -->
+        <div class="preview-panel">
+          <div class="preview-stage">
+            <div class="stage-glow"></div>
+            <div class="preview-cone-wrap" id="previewWrap">
+              <!-- scoops injected by JS -->
+              <div class="preview-base" id="previewBase">
+                <div class="preview-cone-svg" id="previewCone">
+                  <svg viewBox="0 0 130 175" xmlns="http://www.w3.org/2000/svg" width="120">
+                    <defs>
+                      <linearGradient id="pcBodyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#8B4513" />
+                        <stop offset="28%" stop-color="#D2783A" />
+                        <stop offset="60%" stop-color="#E8A060" />
+                        <stop offset="100%" stop-color="#A0521A" />
+                      </linearGradient>
+                      <linearGradient id="pcShadeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="rgba(255,210,140,0.3)" />
+                        <stop offset="100%" stop-color="rgba(0,0,0,0.45)" />
+                      </linearGradient>
+                      <clipPath id="pcClip">
+                        <polygon points="65,172 3,0 127,0" />
+                      </clipPath>
+                    </defs>
+                    <!-- Body -->
+                    <polygon points="65,172 3,0 127,0" fill="url(#pcBodyGrad)" />
+                    <!-- Waffle grid -->
+                    <g clip-path="url(#pcClip)" stroke="#6b3010" stroke-width="1.2" opacity="0.5">
+                      <line x1="-5" y1="22" x2="70" y2="172" />
+                      <line x1="10" y1="0" x2="85" y2="172" />
+                      <line x1="30" y1="0" x2="100" y2="165" />
+                      <line x1="50" y1="0" x2="115" y2="140" />
+                      <line x1="70" y1="0" x2="128" y2="100" />
+                      <line x1="90" y1="0" x2="128" y2="55" />
+                      <line x1="110" y1="0" x2="128" y2="18" />
+                      <line x1="135" y1="22" x2="60" y2="172" />
+                      <line x1="120" y1="0" x2="45" y2="172" />
+                      <line x1="100" y1="0" x2="30" y2="165" />
+                      <line x1="80" y1="0" x2="15" y2="140" />
+                      <line x1="60" y1="0" x2="3" y2="100" />
+                      <line x1="40" y1="0" x2="3" y2="55" />
+                      <line x1="20" y1="0" x2="3" y2="18" />
+                    </g>
+                    <!-- Shade overlay -->
+                    <polygon points="65,172 3,0 127,0" fill="url(#pcShadeGrad)" />
+                    <!-- Edge highlights -->
+                    <line x1="3" y1="0" x2="65" y2="172" stroke="#6b3010" stroke-width="2.5" opacity="0.8" />
+                    <line x1="127" y1="0" x2="65" y2="172" stroke="rgba(0,0,0,0.3)" stroke-width="2" />
+                    <!-- Top rim -->
+                    <line x1="3" y1="0" x2="127" y2="0" stroke="#f0c080" stroke-width="4" stroke-linecap="round"
+                      opacity="0.9" />
+                    <!-- Tip shine -->
+                    <ellipse cx="65" cy="168" rx="4" ry="2" fill="rgba(255,200,100,0.4)" />
+                  </svg>
+                </div>
+                <div class="preview-cup-svg hidden" id="previewCup">
+                  <svg viewBox="0 0 150 130" xmlns="http://www.w3.org/2000/svg" width="138">
+                    <defs>
+                      <linearGradient id="pcupBodyG" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#b03878" />
+                        <stop offset="35%" stop-color="#ee6aaa" />
+                        <stop offset="65%" stop-color="#ff9acc" />
+                        <stop offset="100%" stop-color="#b03878" />
+                      </linearGradient>
+                      <linearGradient id="pcupRimG" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#8c2560" />
+                        <stop offset="50%" stop-color="#f080b8" />
+                        <stop offset="100%" stop-color="#8c2560" />
+                      </linearGradient>
+                      <linearGradient id="pcupShG" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="rgba(255,255,255,0.18)" />
+                        <stop offset="100%" stop-color="rgba(0,0,0,0.3)" />
+                      </linearGradient>
+                    </defs>
+                    <!-- Body -->
+                    <path d="M10,24 L140,24 L122,124 L28,124 Z" fill="url(#pcupBodyG)" />
+                    <!-- Shade -->
+                    <path d="M10,24 L140,24 L122,124 L28,124 Z" fill="url(#pcupShG)" />
+                    <!-- Left shadow -->
+                    <path d="M10,24 L28,24 L28,124" fill="none" stroke="rgba(0,0,0,0.18)" stroke-width="12" />
+                    <!-- Highlight stripe -->
+                    <path d="M40,26 Q43,74 40,122" stroke="rgba(255,255,255,0.28)" stroke-width="8" fill="none"
+                      stroke-linecap="round" />
+                    <!-- Rim -->
+                    <rect x="4" y="13" width="142" height="16" rx="8" fill="url(#pcupRimG)" />
+                    <rect x="4" y="13" width="142" height="7" rx="8" fill="rgba(255,255,255,0.25)" />
+                    <!-- Brand -->
+                    <text x="75" y="74" font-family="Georgia,serif" font-size="10" font-style="italic"
+                      fill="rgba(255,255,255,0.9)" text-anchor="middle" font-weight="bold">Scoops</text>
+                    <text x="75" y="87" font-family="Georgia,serif" font-size="7.5" fill="rgba(255,255,255,0.65)"
+                      text-anchor="middle">&amp; Dreams</text>
+                    <!-- Bottom ellipse shadow -->
+                    <ellipse cx="75" cy="124" rx="47" ry="5" fill="rgba(0,0,0,0.22)" />
+                  </svg>
+                </div>
+              </div>
+              <div class="preview-scoops" id="previewScoops"></div>
+              <div class="preview-toppings-layer" id="previewToppings"></div>
+            </div>
+            <div class="preview-label" id="previewLabel">Your creation</div>
+            <div class="preview-price" id="previewPrice">$0.00</div>
+          </div>
+        </div>
+
+        <!-- Controls -->
+        <div class="controls-panel">
+
+          <!-- Step 1: Base -->
+          <div class="control-step">
+            <div class="step-header">
+              <span class="step-num">1</span>
+              <h3>Choose Your Base</h3>
+            </div>
+            <div class="choice-row" id="baseChoice">
+              <label class="choice-card selected" id="lbl-cone">
+                <input type="radio" name="base" value="cone" checked hidden />
+                <!-- Realistic Waffle Cone SVG -->
+                <div class="base-preview-art">
+                  <svg viewBox="0 0 100 130" xmlns="http://www.w3.org/2000/svg" width="72" height="94">
+                    <defs>
+                      <linearGradient id="coneBodyGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#a0522d" />
+                        <stop offset="30%" stop-color="#d4874a" />
+                        <stop offset="65%" stop-color="#e8a060" />
+                        <stop offset="100%" stop-color="#b5631e" />
+                      </linearGradient>
+                      <linearGradient id="coneShadeGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="rgba(255,200,120,0.25)" />
+                        <stop offset="100%" stop-color="rgba(0,0,0,0.35)" />
+                      </linearGradient>
+                      <clipPath id="coneClip">
+                        <polygon points="50,128 2,4 98,4" />
+                      </clipPath>
+                    </defs>
+                    <!-- Base cone shape -->
+                    <polygon points="50,128 2,4 98,4" fill="url(#coneBodyGrad)" />
+                    <!-- Waffle grid lines (diagonal) -->
+                    <g clip-path="url(#coneClip)" stroke="#7a3e10" stroke-width="1" opacity="0.55">
+                      <!-- diagonal left -->
+                      <line x1="-10" y1="20" x2="60" y2="128" />
+                      <line x1="5" y1="4" x2="75" y2="128" />
+                      <line x1="25" y1="4" x2="90" y2="120" />
+                      <line x1="45" y1="4" x2="98" y2="90" />
+                      <line x1="65" y1="4" x2="98" y2="60" />
+                      <line x1="85" y1="4" x2="98" y2="18" />
+                      <!-- diagonal right -->
+                      <line x1="110" y1="20" x2="40" y2="128" />
+                      <line x1="95" y1="4" x2="25" y2="128" />
+                      <line x1="75" y1="4" x2="10" y2="120" />
+                      <line x1="55" y1="4" x2="2" y2="90" />
+                      <line x1="35" y1="4" x2="2" y2="60" />
+                      <line x1="15" y1="4" x2="2" y2="18" />
+                    </g>
+                    <!-- Lighting overlay -->
+                    <polygon points="50,128 2,4 98,4" fill="url(#coneShadeGrad)" />
+                    <!-- Left edge shadow -->
+                    <line x1="2" y1="4" x2="50" y2="128" stroke="#6b3010" stroke-width="2" opacity="0.7" />
+                    <!-- Right edge shadow -->
+                    <line x1="98" y1="4" x2="50" y2="128" stroke="rgba(0,0,0,0.3)" stroke-width="2" />
+                    <!-- Top rim highlight -->
+                    <line x1="2" y1="4" x2="98" y2="4" stroke="#f0c080" stroke-width="3" stroke-linecap="round"
+                      opacity="0.8" />
+                  </svg>
+                </div>
+                <span class="choice-name">Waffle Cone</span>
+                <span class="choice-price">+$1.00</span>
+              </label>
+              <label class="choice-card" id="lbl-cup">
+                <input type="radio" name="base" value="cup" hidden />
+                <!-- Realistic Cup SVG -->
+                <div class="base-preview-art">
+                  <svg viewBox="0 0 110 105" xmlns="http://www.w3.org/2000/svg" width="80" height="76">
+                    <defs>
+                      <linearGradient id="cupBodyG" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#c94f8a" />
+                        <stop offset="35%" stop-color="#f072b0" />
+                        <stop offset="65%" stop-color="#ff97cc" />
+                        <stop offset="100%" stop-color="#c94f8a" />
+                      </linearGradient>
+                      <linearGradient id="cupRimG" x1="0%" y1="0%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#a03070" />
+                        <stop offset="50%" stop-color="#f090c0" />
+                        <stop offset="100%" stop-color="#a03070" />
+                      </linearGradient>
+                      <linearGradient id="cupShadeG" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="rgba(255,255,255,0.2)" />
+                        <stop offset="100%" stop-color="rgba(0,0,0,0.25)" />
+                      </linearGradient>
+                    </defs>
+                    <!-- Cup body (trapezoid) -->
+                    <path d="M8,22 L102,22 L88,102 L22,102 Z" fill="url(#cupBodyG)" />
+                    <!-- Shading overlay -->
+                    <path d="M8,22 L102,22 L88,102 L22,102 Z" fill="url(#cupShadeG)" />
+                    <!-- Left shadow strip -->
+                    <path d="M8,22 L22,22 L22,102 L22,102" fill="none" stroke="rgba(0,0,0,0.2)" stroke-width="8"
+                      stroke-linecap="butt" />
+                    <!-- Highlight strip -->
+                    <path d="M35,24 Q38,62 36,100" stroke="rgba(255,255,255,0.3)" stroke-width="6" fill="none"
+                      stroke-linecap="round" />
+                    <!-- Rim -->
+                    <rect x="3" y="12" width="104" height="14" rx="7" fill="url(#cupRimG)" />
+                    <rect x="3" y="12" width="104" height="6" rx="7" fill="rgba(255,255,255,0.2)" />
+                    <!-- Brand text on cup -->
+                    <text x="55" y="66" font-family="Georgia,serif" font-size="8" font-style="italic"
+                      fill="rgba(255,255,255,0.85)" text-anchor="middle" font-weight="bold">Scoops</text>
+                    <text x="55" y="76" font-family="Georgia,serif" font-size="6" fill="rgba(255,255,255,0.6)"
+                      text-anchor="middle">&amp; Dreams</text>
+                    <!-- Bottom edge -->
+                    <ellipse cx="55" cy="102" rx="33" ry="4" fill="rgba(0,0,0,0.25)" />
+                  </svg>
+                </div>
+                <span class="choice-name">Cup / Dish</span>
+                <span class="choice-price">+$0.50</span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Step 2: Scoops -->
+          <div class="control-step">
+            <div class="step-header">
+              <span class="step-num">2</span>
+              <h3>Pick Your Scoops <span class="step-hint">(up to 3)</span></h3>
+            </div>
+            <div class="flavor-grid" id="flavorGrid">
+              <!-- flavors injected by JS -->
+            </div>
+          </div>
+
+          <!-- Step 3: Toppings -->
+          <div class="control-step">
+            <div class="step-header">
+              <span class="step-num">3</span>
+              <h3>Add Toppings</h3>
+            </div>
+            <div class="toppings-grid" id="toppingsGrid">
+              <!-- toppings injected by JS -->
+            </div>
+          </div>
+
+          <!-- Add to Cart -->
+          <div class="control-step">
+            <div class="step-header">
+              <span class="step-num">4</span>
+              <h3>Complete Your Order</h3>
+            </div>
+            <div class="order-summary" id="orderSummary">
+              <p class="os-text">Select a scoop to get started!</p>
+            </div>
+            <button class="btn btn-primary btn-full" id="addToCartBtn" disabled>
+              Add to Cart — <span id="totalPrice">$0.00</span>
+            </button>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── ABOUT ───────────── -->
+  <section class="about-section" id="about">
+    <div class="container about-layout">
+      <div class="about-visual">
+        <div class="about-card card-1">
+          <span>🏆</span>
+          <p>Best Artisan Ice Cream 2024</p>
+        </div>
+        <div class="about-card card-2">
+          <span>⭐</span>
+          <p>4.9 / 5 — 2,000+ Reviews</p>
+        </div>
+        <div class="about-blob"></div>
+        <div class="about-img-placeholder">
+          <div class="ab-scoops">
+            <div class="ab-scoop ab-s1">🍓</div>
+            <div class="ab-scoop ab-s2">🍫</div>
+            <div class="ab-scoop ab-s3">🥭</div>
+          </div>
+          <p>Handcrafted with love since 2018</p>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-tag">Our Story</span>
+        <h2 class="section-title">Made with <em>Passion</em>,<br>Served with <em>Joy</em></h2>
+        <p>We started as a small family kitchen in 2018, blending real fruits, fresh cream, and bold ideas into flavors
+          that make you feel something. Every scoop tells a story.</p>
+        <p>Today we serve over 10,000 happy customers every month — but the recipe hasn't changed: <strong>real
+            ingredients, real love, real taste.</strong></p>
+        <div class="about-values">
+          <div class="av-item"><span>🌱</span> Sustainably Sourced</div>
+          <div class="av-item"><span>🧪</span> No Artificial Additives</div>
+          <div class="av-item"><span>🤝</span> Community First</div>
+          <div class="av-item"><span>💚</span> Eco Packaging</div>
+        </div>
+        <a href="#menu" class="btn btn-primary">See Our Flavors</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── TESTIMONIALS ───────────── -->
+  <section class="testimonials-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Happy Customers</span>
+        <h2 class="section-title">What People <em>Say</em></h2>
+      </div>
+      <div class="testimonials-grid">
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"The strawberry cheesecake scoop changed my life. I drive 30 minutes just for this!"</p>
+          <div class="testi-author"><span class="testi-avatar">😊</span> Sarah M.</div>
+        </div>
+        <div class="testi-card testi-featured">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"The customizer is so fun! My kids built their own scoops and absolutely loved it. Best experience ever."
+          </p>
+          <div class="testi-author"><span class="testi-avatar">🧑‍👧</span> James & Family</div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Mango sorbet with chili flakes? Sounds wild, tastes incredible. These people are geniuses."</p>
+          <div class="testi-author"><span class="testi-avatar">🌟</span> Priya K.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── NEWSLETTER ───────────── -->
+  <section class="newsletter-section">
+    <div class="container">
+      <div class="newsletter-card">
+        <div class="nl-blob"></div>
+        <h2>Get <em>Sweet Deals</em> in Your Inbox</h2>
+        <p>Weekly new flavor drops, exclusive discounts, and seasonal specials — delivered chilled.</p>
+        <form class="nl-form" id="nlForm" onsubmit="subscribeNewsletter(event)">
+          <input type="email" placeholder="your@email.com" required id="nlEmail" />
+          <button type="submit" class="btn btn-primary">Subscribe 🍦</button>
+        </form>
+        <p class="nl-note" id="nlNote"></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────── FOOTER ───────────── -->
+  <footer class="footer">
+    <div class="container footer-layout">
+      <div class="footer-brand">
+        <div class="nav-brand">
+          <span class="brand-icon">🍦</span>
+          <span class="brand-name">Scoops <em>&amp; Dreams</em></span>
+        </div>
+        <p>Premium artisan ice cream crafted with love, served with joy.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram">📸</a>
+          <a href="#" aria-label="Facebook">👍</a>
+          <a href="#" aria-label="TikTok">🎵</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#customizer">Customize</a></li>
+          <li><a href="#about">About Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#">FAQ</a></li>
+          <li><a href="#">Delivery Info</a></li>
+          <li><a href="#">Allergen Info</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-links">
+        <h4>Contact</h4>
+        <ul>
+          <li>📍 12 Cream Lane, Sweetville</li>
+          <li>📞 +1 (800) SCOOPS</li>
+          <li>✉️ hello@scoopsdreams.com</li>
+          <li>🕐 Open Daily 10AM – 10PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Scoops &amp; Dreams. Made with 🍦 and ❤️. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart 🛒</h3>
+      <button class="cart-close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty">Your cart is empty.<br>Build your scoop! 🍦</div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <div class="cart-total">Total: <strong id="cartTotal">$0.00</strong></div>
+      <button class="btn btn-primary btn-full" onclick="checkout()">Checkout 🎉</button>
+    </div>
+  </aside>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
